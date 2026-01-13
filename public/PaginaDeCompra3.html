@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>YangEntregas - Melhor Site de  Compras Mundial</title>
+        <link rel="stylesheet" href="Xeexes.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+<header>
+    
+    <ul>
+        <li><a href="Index.html"><img src="iMG/Logo.png" class="img45" height="100px"></a></li>
+          <li style="float:right"><a href="Carrinho.html">Carrinho</a>
+            <li style="float: right;">
+            <div>
+                    <a href="Login.html" class="img35">Login/Registro</a>
+                </li>
+            <li style="float: right;">
+                <div class="search-container">
+                <button type="submit"><img src="iMG/Button1.png" width="25px"></i></button>
+                <input type="text" placeholder="Search..." name="search"></input></li>
+      </ul>
+      <ul class="ul2">
+        <li style="float:right"><a href="#">Lojas</a>
+            <li style="float:right"><a href="#">Cartão Yang</a>
+                <li style="float:right"><a href="#">Campanhas</a>
+                    <li style="float:right"><a href="#">Folhetos</a>
+                        <li style="float:right"><a href="#">Cupòes</a>
+                            <li style="float:right"><a href="#">Produtos</a>
+                </div>
+      </ul>
+    </header>
+    <body>
+        <hr>
+        <section>
+            <form action="/AddCarrinho" method="POST">
+            <img src="img/Picanha.png" style="float:left" width="50%">
+                <div class="textplace" style="float:right">
+                    <h2 id="Nome">Picanha de Bovino América do Sul Inteira</h2>
+                    <h3 id="Price">19.99€</h3>
+                    <p id="Desc">Tipo de produto: Bovino Consumo: Assar/Fritar/Grelhar Formato: Picanha</p><br>
+                        <input type="hidden" name="Id" value="3">
+                        <input type="hidden" name="Img" value="img/Picanha.png">
+                        <input type="hidden" name="Nome" value="Picanha de Bovino América do Sul Inteira">
+                        <input type="hidden" name="Price" value="19.99">
+                        <button type="submit" class="Butaum2">Adicionar ao carrinho</button>
+                        </form>
+                </div>
+        </section>
+    </body>
+</html>

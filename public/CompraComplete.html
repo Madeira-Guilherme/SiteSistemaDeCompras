@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>Completar Compra - YangEntregas</title>
+        <link rel="stylesheet" href="Xeexes.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+<header>
+    <ul>
+        <li><a href="Index.html"><img src="iMG/Logo.png" class="img45" height="100px"></a></li>
+          <li style="float:right"><a href="Carrinho.html">Carrinho</a>
+            <li style="float: right;">
+            <div>
+                    <a href="Login.html" class="img35">Login/Registro</a>
+                </li>
+            <li style="float: right;">
+                <div class="search-container">
+                <button type="submit"><img src="iMG/Button1.png" width="25px"></i></button>
+                <input type="text" placeholder="Search..." name="search"></input></li>
+      </ul>
+      <ul class="ul2">
+        <li style="float:right"><a href="#">Lojas</a>
+            <li style="float:right"><a href="#">Cartão Yang</a>
+                <li style="float:right"><a href="#">Campanhas</a>
+                    <li style="float:right"><a href="#">Folhetos</a>
+                        <li style="float:right"><a href="#">Cupòes</a>
+                            <li style="float:right"><a href="#">Produtos</a>
+                </div>
+      </ul>
+    </header>
+    <body>   
+        <div class="textplace3">
+            <form action="/Complete" method="POST">
+                <input type="text" placeholder="Nome" name="Name" class="input2" required></input>
+                <input type="text" placeholder="0000-0000-0000-0000" name="CardNum" class="input2" required></input>
+                <input type="text" placeholder="CVV" name="Cvv" class="input3" required></input>
+                <input type="text" placeholder="MM/YY" name="Date" class="input4" required></input>
+                <input list="browsers" placeholder="Payment Type" name="Date" class="input5"required></input>
+                    <datalist id="browsers">
+                    <option value="Visa">
+                    <option value="MasterCard">
+                    <option value="MbWay">
+                    <option value="PayPal">
+                    <option value="PayOnPlace">
+                </datalist>
+            <button class="butaum5" name="submit">Completar Compra</button>
+            </form>
+        </div>
+    </body>
+</html>
